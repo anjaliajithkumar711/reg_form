@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background: #d8d8d8;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+      .container {
+        background-color: rgb(177, 193, 245);
+        width: 600px;
+        padding: 20px;
+        border-radius: 10px;
+        gap: 30px;
+        border: 1px solid #999;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        box-sizing: border-box;
+      }
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      .form {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        gap: 20px;
+      }
+      .label {
+        width: 150px;
+        font-weight: bold;
+        text-align: right;
+        margin-bottom: 5px;
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="password"],
+      input[type="date"],
+      input[type="tel"],
+      input[type="file"] {
+        flex: 1;
+        padding: 8px;
+        border: 1px solid #999;
+        border-radius: 4px;
+      }
+      input[type="radio"],
+      input[type="checkbox"] {
+        flex: 0;
+        margin-left: 10px;
+        border: 1px solid #999;
+        border-radius: 4px;
+        background-color: #fff;
+      }
+      input[type="button"],
+      input[type="clear"] 
+      {
+        background-color: rgb(86, 116, 214);
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #999;
+        cursor: pointer;
+        color: black;
+        font-weight: bold;
+        justify-content: center;
+        align-items: center;
+        width: 100px;
+      }
+      button {
+        background-color: rgb(86, 116, 214);
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #999;
+        cursor: pointer;
+        color: black;
+        font :20px bold;
+        width: 100px;
+        margin-left: 100px;
+        font-weight: bold;
+      }
+      button:hover {
+        background-color: rgb(19, 42, 121);
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Employee Registration Form</h2>
+      <form>
+        <div class="form">
+          <label class="label">Full Name</label>
+          <input type="text" />
+        </div>
+        <div class="form">
+          <label class="label">Email</label>
+          <input type="email" />
+        </div>
+        <div class="form">
+          <label class="label">Password</label>
+          <input type="password" />
+        </div>
+        <div class="form">
+          <label class="label">Confirm Password</label>
+          <input type="password" />
+        </div>
+        <div class="form">
+          <label class="label" >Gender</label>
+          <fieldset style="background-color: white; border: 1px solid #999; border-radius: 4px; padding: 10px; display: flex; gap: 10px; width: 70%;">  
+            <input type="radio" name="gender" value="male" style="background-color: white;"/>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="female" style="background-color: white;"/>
+            <label for="female">Female</label>
+          </fieldset>
+        </div>
+        <div class="form">
+          <label class="label">Date of Birth</label>
+          <input type="date" />
+        </div>
+        <div class="form">
+          <label class="label">Phone Number</label>
+          <input type="tel" />
+        </div>
+        <div class="form">
+          <label class="label">Resume</label>
+          <input type="file" style="background-color: white;"/>
+        </div>
+        <div class="form">
+          <label class="label">Physically Challenged:</label>
+          <fieldset style="background-color: white; border: 1px solid #999; border-radius: 4px; padding: 10px; display: flex; gap: 10px; width: 70%;">  
+            <input type="checkbox" name="physically_challenged" value="yes" style="background-color: white;"/>
+            <label for="physically_challenged" >(Check if Physically Challenged) </label>
+          </fieldset>
+        </div>
+        <div class="form">
+          <label class="label">Country</label>
+          <input type="text" />
+        </div>
+        <div class="form">
+          <label class="label">City</label>
+          <input type="text" />
+        </div>
+        <div class="form">
+          <label class="label">Address</label>
+          <input type="text" />
+        </div>
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
